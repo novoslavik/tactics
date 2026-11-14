@@ -1,0 +1,16 @@
+; Test level: a small warehouse block. The squad starts bottom left, enemies are inside.
+; Legend: . floor  # wall  o low cover  1-4 squad start  e enemy start  (space) nothing
+##################
+#........#.......#
+#..e.....#...e...#
+#....oo..#.......#
+#........##.###..#
+#..o.............#
+#..o.....oo......#
+#####.####...o...#
+#............o...#
+#.1..............#
+#.2..oo...#..e...#
+#.3.......#......#
+#.4.......#......#
+##################
