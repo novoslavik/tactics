@@ -3,7 +3,7 @@
 A short, finished turn-based squad tactics game in 3D, planned for Steam. Plain C++20 on
 SDL3 + OpenGL 3.3, with no engine. Targets Windows first and Steam Deck / Linux second.
 
-**Private repository. All rights reserved.** Third-party components are listed in
+**Source is public for viewing. All rights reserved.** Third-party components are listed in
 [THIRD_PARTY.md](THIRD_PARTY.md).
 
 ![Prototype: the test level with the squad's movement range](docs/screenshots/prototype.png)
